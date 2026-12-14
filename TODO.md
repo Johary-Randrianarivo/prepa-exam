@@ -76,7 +76,7 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Parfait | `fait` | |
 | [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Parfait | `fait` | |
 | [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Parfait | `fait` | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | |  | |
+| [x] | Pannes insérées, dont une qui chevauche deux mois | Parfait | `fait` | |
 
 ## 3. Saisie des tournées
 
