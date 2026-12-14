@@ -56,9 +56,9 @@
 
 | ✔   | Tâche                                                                                              | Qui | Statut  | Remarque |
 | --- | -------------------------------------------------------------------------------------------------- | --- | ------- | -------- |
-| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |     | Fait |          |
-| [x] | Modèle conceptuel de données (MCD) dessiné                                                         |     | Fait |          |
-| [ ] | Modèle logique de données (MLD) rédigé                                                             |     | À faire |          |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |Johary     | Fait    |          |
+| [x] | Modèle conceptuel de données (MCD) dessiné                                                         |Johary     | Fait    |          |
+| [x] | Modèle logique de données (MLD) rédigé                                                             |Johary     | Fait |          |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  |     | À faire |          |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |     | À faire |          |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |     | À faire |          |
