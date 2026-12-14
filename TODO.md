@@ -48,9 +48,9 @@
 | [x] | Dépôt Git créé et partagé avec l'enseignant | Parfait | `Fait` | |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Parfait | `Fait` | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Parfait | `Fait` | |
-| [x] | Connexion à la base configurée et testée | Parfait | `Fait` | un peut bloqué sur la vues avec twig, j'ai dû modifier `services.php` |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [x] | Connexion à la base configurée et testée | Parfait | `Fait` | un peu bloqué sur la vues avec twig, j'ai dû modifier `services.php` |
+| [x] | Répartition des tâches entre les deux membres du binôme | Parfait, Johary | `Fait` | |
+| [ ] | Lecture complète du sujet et liste des questions au besoin | Parfait, Johary | `Fait` | |
 
 ## 1. Conception de la base de données
 
