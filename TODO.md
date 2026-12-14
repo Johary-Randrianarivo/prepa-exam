@@ -18,12 +18,12 @@
 | Étudiant 1 : nom, prénom | Rasoanaivo Radonirina Parfait |
 | Étudiant 1 : numéro étudiant | ETU005081 |
 | Étudiant 1 : user Git | pafait-soanaivo-etu005081 |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
+| Étudiant 2 : nom, prénom |RANDRIANARIVO Johary Stefanho |
+| Étudiant 2 : numéro étudiant |ETU004823 |
+| Étudiant 2 : user Git |ETU004823 |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL |
-| Lien du dépôt Git |  |
-| Date de dernière mise à jour | |
+| Lien du dépôt Git |https://github.com/parfaitsoanaivo-ai/prepa-exam  |
+| Date de dernière mise à jour |14/12/2026 |
 
 ## Avancement global
 
