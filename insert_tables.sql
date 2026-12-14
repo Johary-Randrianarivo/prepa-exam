@@ -20,3 +20,24 @@ INSERT INTO livreur (nom, prenom) VALUES
     ('Ratsimba', 'Tiana'),
     ('Rafidison', 'Lova');
 
+USE cooperative;
+
+INSERT INTO depot (nom) VALUES
+    ('Dépôt Sud'),
+    ('Dépôt Nord');
+
+INSERT INTO zone (nom) VALUES
+    ('Analakely'),
+    ('Ivandry'),
+    ('Behoririka'),
+    ('67 Ha');
+
+INSERT INTO distance (id_depot, id_zone, km) VALUES
+    (1, 1, 8.50),
+    (1, 2, 12.00),
+    (1, 3, 9.20),
+    (1, 4, 6.40),
+    (2, 1, 5.10),
+    (2, 2, 4.80),
+    (2, 3, 3.60),
+    (2, 4, 7.30);
