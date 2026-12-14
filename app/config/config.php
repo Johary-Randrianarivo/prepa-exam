@@ -24,7 +24,7 @@ return [
     'database' => [
         'driver' => 'mysql',
         'host' => '127.0.0.1',
-        'dbname' => 'MOTO',
+        'dbname' => 'cooperative',
         'user' => 'root',
         'password' => '',
         'charset' => 'utf8mb4',
