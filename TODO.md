@@ -13,31 +13,31 @@
 
 ## Identification du groupe
 
-| Champ | Valeur |
-|---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Champ                             | Valeur                                           |
+| --------------------------------- | ------------------------------------------------ |
+| Étudiant 1 : nom, prénom          |                                                  |
+| Étudiant 1 : numéro étudiant      |                                                  |
+| Étudiant 1 : user Git             |                                                  |
+| Étudiant 2 : nom, prénom          | RANDRIANARIVO Solofonofinidy Johary Stefanho     |
+| Étudiant 2 : numéro étudiant      | ETU4823                                          |
+| Étudiant 2 : user Git             | ETU004823                                        |
+| SGBD choisi (MySQL ou PostgreSQL) | MySQL                                            |
+| Lien du dépôt Git                 | https://github.com/parfaitsoanaivo-ai/prepa-exam |
+| Date de dernière mise à jour      | 14/12/2026                                       |
 
 ## Avancement global
 
-| Partie | Progression (cases cochées / total) |
-|---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
-| 3. Saisie des tournées | / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
-| 5. Pannes et disponibilité | / 5 |
-| 6. Salaire des livreurs | / 7 |
-| 7. Application web (Flight MVC) | / 7 |
-| 8. Finalisation | / 5 |
+| Partie                                 | Progression (cases cochées / total) |
+| -------------------------------------- | ----------------------------------- |
+| 0. Préparation                         | / 6                                 |
+| 1. Conception de la base               | / 8                                 |
+| 2. Jeu de données de test              | / 6                                 |
+| 3. Saisie des tournées                 | / 5                                 |
+| 4. Requêtes : bénéfices et rentabilité | / 6                                 |
+| 5. Pannes et disponibilité             | / 5                                 |
+| 6. Salaire des livreurs                | / 7                                 |
+| 7. Application web (Flight MVC)        | / 7                                 |
+| 8. Finalisation                        | / 5                                 |
 
 ---
 
