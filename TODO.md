@@ -60,10 +60,10 @@
 | [x] | Modèle conceptuel de données (MCD) dessiné                                                         |Johary     | Fait    |          |
 | [x] | Modèle logique de données (MLD) rédigé                                                             |Johary     | Fait |          |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  |Johary     | Fait |          |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |     | À faire |          |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |     | À faire |          |
-| [ ] | Table des pannes de moto (date de début, date de fin)                                              |     | À faire |          |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |     | À faire |          |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |johary     | Fait |          |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |Johary     | Fait |          |
+| [x] | Table des pannes de moto (date de début, date de fin)                                              |Johary     | Fait |          |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |Johary     | Fait |          |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
